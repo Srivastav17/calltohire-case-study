@@ -26,6 +26,6 @@ An orchestrator drives the call, the interview agent asks the questions, and the
 
 ## Sources
 
-[Zapier AI interview pilot](https://zapier.com) · [Employment Hero: Pivotel case study](https://employmenthero.com/uk/case-studies/pivotel-satellite/)
+[Zapier: AI recruiting pilot results](https://zapier.com/blog/ai-recruiting-ama-workshop) · [Employment Hero: Pivotel case study](https://employmenthero.com/uk/case-studies/pivotel-satellite/)
 
 More projects: [gauravsrivastava.in/projects](https://gauravsrivastava.in/projects)
